@@ -28,3 +28,21 @@ public class UndoOperation {
 	}
 
 }
+
+
+
+/// Real-world application: Suppose you have 10,000 customer email addresses in an ArrayList and want 
+/// to remove duplicates. You can create a HashSet from that list.
+
+
+
+
+
+
+
+
+
+
+
+
+
